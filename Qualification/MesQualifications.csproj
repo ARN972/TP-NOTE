@@ -1,0 +1,17 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="..\MesQualifications\*.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="C:\Users\User\Documents\Qualification.cs" Link="Qualification.cs" />
+  </ItemGroup>
+
+</Project>

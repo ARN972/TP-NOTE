@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Qualification/MesQualifications.csproj" />
+  <Project Path="TP NOTE/TP NOTE.csproj" />
+  <Project Path="WinFormsApp1/WinFormsApp1.csproj" Id="64203691-cf16-45b4-9a37-4da1acb36b98" />
+</Solution>
